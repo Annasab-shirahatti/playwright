@@ -1,0 +1,152 @@
+{
+  "runId": "run-1775721811470",
+  "timestamp": "2026-04-09T08:03:31.470Z",
+  "tests": {
+    "[chrome] orangeHRM_login.spec.js::test @smoke": {
+      "testId": "[chrome] orangeHRM_login.spec.js::test @smoke",
+      "title": "test @smoke",
+      "file": "orangeHRM_login.spec.js",
+      "status": "passed",
+      "duration": 27876,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 339,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 25,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 296,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 4395,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 522,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 31,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 77,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Admin' })",
+          "duration": 3525,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: ' Add' })",
+          "duration": 1296,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('.oxd-icon.bi-caret-down-fill.oxd-select-text--arrow').first()",
+          "duration": 365,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('option', { name: 'Admin' })",
+          "duration": 85,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('div:nth-child(3) > .oxd-input-group > div:nth-child(2) > .oxd-select-wrapper > .oxd-select-text > .oxd-select-text--after > .oxd-icon')",
+          "duration": 92,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByText('Enabled')",
+          "duration": 93,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Type for hints...' })",
+          "duration": 96,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"a\" getByRole('textbox', { name: 'Type for hints...' })",
+          "duration": 26,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for timeout",
+          "duration": 5024,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Press \"ArrowDown\"",
+          "duration": 16,
+          "category": "pw:api"
+        },
+        {
+          "title": "Press \"Enter\"",
+          "duration": 10,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Dixit0.8358515579228054\" getByRole('textbox').nth(2)",
+          "duration": 31,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin123\" getByRole('textbox').nth(3)",
+          "duration": 43,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin123\" getByRole('textbox').nth(4)",
+          "duration": 28,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Save' })",
+          "duration": 80,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('img', { name: 'profile picture' })",
+          "duration": 73,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('menuitem', { name: 'Logout' })",
+          "duration": 1384,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 285,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Users\\Administrator\\Documents\\playwright_automation\\test-results\\orangeHRM_login-test-smoke-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] orangeHRM_login.spec.js____test @smoke-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

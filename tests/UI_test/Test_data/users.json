@@ -1,0 +1,17 @@
+[
+   {
+    "uname": "sammyk@gmail.com",
+    "Password": "qwertyuiop",
+    "Exp_Result": "log out"
+  },
+  {
+    "uname": "testuser1@example.com",
+    "Password": "Test@123",
+    "Exp_Result": "The credentials provided are incorrect"
+  },
+  {
+    "uname": "invaliduser@example.com",
+    "Password": "wrongpassword",
+    "Exp_Result": "The credentials provided are incorrect"
+  }
+]
